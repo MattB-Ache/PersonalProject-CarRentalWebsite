@@ -1,0 +1,254 @@
+
+.nav-link{
+    color: rgb(25, 25, 25);
+    font-family: Zalando Sans Expanded;
+    font-size: 20px;
+}
+
+.btn{
+    background-color: rgb(250, 126, 3);
+    font-family: Zalando Sans Expanded;
+    color: rgb(25, 25, 25);
+    font-size: 20px;
+    border: none;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.big{
+    color: rgb(250, 126, 3);
+}
+
+ul:hover{
+    color: #68d22f;
+}
+
+.logo{
+    width: 150px;
+    height: 100%;
+}
+
+
+
+.our-cars {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.display-5{
+    font-family: Zalando Sans Expanded;
+    font-size: 50px;
+}
+
+
+#login{
+    background-color: white;
+    color: rgb(25, 25, 25);
+}
+
+#login:hover{
+   background-color: rgb(250, 126, 3);
+}
+
+
+.car1{
+    width: 700px;
+}
+
+
+.my-background{
+    position: relative;
+    margin-top: 200px;
+    height: 400px;
+}
+
+
+.col-lg-6,
+.fs-4,
+.fs-5,
+.py-2{
+    font-family: Zalando Sans Expanded;
+    font-size: 20px;
+}
+
+
+#btnDefault{
+    background-color: white;
+    color: rgb(25, 25, 25);
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+#btnDefault:hover{
+   background-color: rgb(250, 126, 3);
+}
+
+
+.hr{
+   display: flex;
+   justify-content: center;
+   width: 100%;
+   color: rgb(127, 126, 126);
+   margin: 15px auto;
+}
+
+
+.container{
+    font-family: Zalando Sans Expanded;
+}
+
+
+
+.models {
+   height: 60vh;
+   width: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: flex-start;
+   gap: 10px;
+   padding: 20px;
+   margin: 0 auto;
+}
+
+.models-buttons {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   min-width: 150px;
+}
+
+.btn-models {
+   width: 150px;
+   background-color: white;
+}
+
+.btn-models:hover,
+.btn-models.active {
+   background-color: rgb(250, 126, 3);
+   color: white;
+   border: none;
+}
+
+.models-preview {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: px;
+   max-width: 800px;
+   width: 100%;
+   margin: 0 auto;
+}
+
+#preview-img {
+   max-width: 100%;
+   min-width: 300px;
+   height: auto;
+   transition: opacity 0.5s ease;
+}
+
+.car-properties {
+   background-color: rgb(250, 126, 3);
+   border-radius: 20px;
+   box-shadow: 4px 4px 8px rgba(0,0,0,0.4);
+   padding: 20px;
+   min-width: 250px;
+   margin: 0 auto;
+}
+
+.info-table th,
+.info-table td {
+   padding: 10px 15px;
+   font-family: Zalando Sans Expanded;
+}
+
+
+.g-5{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.message{
+   height: 150px;
+   margin: 0 auto;
+}
+
+.container-contact{
+   font-family: Zalando Sans Expanded;
+   font-size: 20px;
+}
+
+.py-5{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+.lead{
+   width: 500px;
+   margin: 0 auto;
+}
+
+.form-signin{
+   font-family: Zalando Sans Expanded;
+   font-size: 20px;
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+   width: 500px;
+   margin: 0 auto;
+}
+
+.w-100{
+   display: flex;
+   justify-content: center;
+}
+
+
+.featurette{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   width: 80%;
+   margin: 0 auto;
+}
+
+.col-md-7{
+   margin-top: 100px;
+   font-family: Zalando Sans Expanded;
+   font-size: 20px;
+}
+
+#aboutpic{
+   width: 100%;
+   height: 100%;
+}
+
+.row-about{
+   width: 50rem;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 50px;
+   margin: 0 auto;
+   font-family: Zalando Sans Expanded;
+   font-size: 20px;
+}
+
+#models-container{
+   margin-top: 200px;
+   margin-bottom: 500px;
+}
+
+.h2{
+   font-weight: 700 !important;
+}
+
+
+@media (max-width: 992px) {
+    .models {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+   }
+   

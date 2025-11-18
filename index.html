@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header
+        class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-between py-3 mb-4 border-bottom"
+      >
+        <div class="col-md-3 mb-2 mb-md-0">
+          <a
+            href=""
+            class="d-inline-flex link-body-emphasis text-decoration-none"
+          >
+            <img
+              src="./Assets/car-rental-logo-simple-modern_434503-737-4190828714.jpg"
+              class="logo"
+              alt="car rental logo"
+            />
+          </a>
+        </div>
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+          <li><a href="#" class="nav-link px-2 link-secondary">Home</a></li>
+          <li><a href="./about.html" class="nav-link px-2">About</a></li>
+          <li><a href="./models.html" class="nav-link px-2">Models</a></li>
+          
+          <li><a href="./contact.html" class="nav-link px-2">Contact</a></li>
+        </ul>
+        <div class="col-md-3 text-end">
+          <a href="./login.html" class="btn btn-outline-primary me-2" id="login">
+  Login
+</a>
+
+<a href="./signin.html" class="btn btn-primary">
+  Sign-up
+</a>
+        </div>
+      </header>
+     
+    </div>
+
+     <div class="container col-xxl-8 px-4 py-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img src="./Assets/cityscape disegnato a matita colore arancione, vista solo frontale, solo i bordi degli edifici disegnate ,.jpg" class="my-background" alt="">
+            <img src="./Assets/vista-dell-auto-3d.png" alt="car" class="car1" />
+          </div>
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+              Save <span class="big">Big</span> with our car rental
+            </h1>
+            <p class="lead">
+              Our car rental company provides flexible and affordable solutions for both individuals and businesses. With a wide range of new vehicles and dedicated customer support, we make every journey simple, safe, and worry-free.
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <a href="./contact.html" class="btn btn-primary btn-lg px-4 me-md-2">
+             Contact us
+            </a>
+              <a href="./models.html" class="btn btn-primary btn-lg px-4 me-md-2">
+             Our Cars
+            </a>
+                
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+    <hr class="hr">
+    
+
+      <div class="our-cars">
+       <h2 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+              Find <span class="big">Your</span> perfect car.
+            </h2>
+      </div>
+
+      <div class="models">
+       
+        <div class="models-buttons">
+          <button type="button" class="btn btn-models active" data-img="./Assets/img1.jpg">SUV - Audi </button>
+          <button type="button" class="btn btn-models" data-img="./Assets/img2.jpg">UV /OffRoad</button>
+          <button type="button" class="btn btn-models" data-img="./Assets/img3.jpg">Economy - Ford</button>
+          <button type="button" class="btn btn-models" data-img="./Assets/img4.jpg">SUV - Ford</button>
+        </div>
+          
+      <div class="models-preview">
+        <img id="preview-img" src="./Assets/img1.jpg" alt="">
+    </div>
+
+    <div class="car-properties">
+      <table class="info-table">
+        <tr><th>Model</th><td id="tab-model"></td></tr>
+        <tr><th>Anno</th><td id="tab-year"></td></tr>
+        <tr><th>Potenza</th><td id="tab-power"></td></tr>
+        <tr><th>Consumi</th><td id="tab-consumption"></td></tr>
+    </table>
+
+    </div>
+
+          </div>
+        </div>
+      </div>
+
+
+    
+
+      
+    <div class="container py-3">
+      <header>
+        <div
+          class="d-flex flex-column flex-md-row align-items-center pb-3 mb-4 border-bottom"
+        >
+          <a
+            href="/"
+            class="d-flex align-items-center link-body-emphasis text-decoration-none"
+          >
+           <img src="./Assets/car-rental-logo-simple-modern_434503-737-4190828714.jpg" class="logo" alt="">
+              <title>Bootstrap</title>
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z"
+                fill="currentColor"
+              ></path>
+            </svg>
+            
+          </a>
+          
+        </div>
+        <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+          <h1 class="display-4 fw-normal text-body-emphasis">Pricing</h1>
+          <p class="fs-5 text-body-secondary">
+            Transparent plans designed for every journey.
+No hidden fees, no surprises — just clear pricing and reliable cars.
+          </p>
+        </div>
+      </header>
+      <main>
+        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Basic</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title">
+                  $299<small class="text-body-secondary fw-light">/mo</small>
+                </h1>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>150km/day</li>
+                  <li>Basic coverage</li>
+                  <li>Email only</li>
+                  
+                </ul>
+              <a href="contact.html" class="w-100 btn btn-lg btn-outline-primary">
+  Contact us
+</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Standard</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title">
+                  $449<small class="text-body-secondary fw-light">/mo</small>
+                </h1>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>250 km/day</li>
+                  
+                  <li>Full Coverage</li>
+                  <li>Phone & Email</li>
+                </ul>
+                <a href="contact.html" class="w-100 btn btn-lg btn-outline-primary">
+  Contact us
+</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm border-primary">
+              <div class="card-header py-3 text-bg-primary border-primary">
+                <h4 class="my-0 fw-normal">Premium</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title">
+                  $629<small class="text-body-secondary fw-light">/mo</small>
+                </h1>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>Unlimited</li>
+                  
+                  <li>Full + theft protection</li>
+                  <li>Priority Hotline</li>
+                  
+                </ul>
+                <a href="contact.html" class="w-100 btn btn-lg btn-outline-primary">
+                 Contact us
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+       
+      </main>
+      
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <script src="./index.js"></script>
+  </body>
+</html>
